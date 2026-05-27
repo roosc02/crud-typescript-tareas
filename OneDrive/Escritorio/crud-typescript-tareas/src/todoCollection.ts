@@ -17,8 +17,7 @@ export class TodoCollection {
         return this.nextId;
     }
 
-    getTodoById(id: number): TodoItem {
-        return this.itemMap.get(id);
+    getTodoById(id: number): TodoItem | undefined {        return this.itemMap.get(id);
     }
 
     getTodoItems(includeComplete: boolean): TodoItem[] {
